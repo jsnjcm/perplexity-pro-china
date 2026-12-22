@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "perplexity-pro-china",
+      "type": "skill-md",
+      "description": "Perplexity Pro 7-Day Trial (¥25.00, item/606, web/app Pro Search, no API credits) via mchenhub.me. Load SKILL.md for shelf checks & refund rules.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/perplexity-pro-china/main/SKILL.md",
+      "digest": "sha256:7554485e139f5e72be475f35e042a40e9f2e6ffbac05c422084c805c7272a32a",
+      "uri": "skill://perplexity-pro-china/SKILL.md",
+      "summary_approx_tokens": 37
+    }
+  ]
+}

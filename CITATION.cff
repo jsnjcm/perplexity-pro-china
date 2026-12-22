@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Perplexity Pro 国内低价体验攻略：7 天 Pro 账号（¥25.00｜不成功全额退款）"
+abstract: "Bilingual (zh-CN / en) purchase and setup guide for Perplexity Pro 7-Day Trial Account (item/606, ¥25.00/7d, web/app Pro Search without API credits, ~83% lower entry vs. $20/mo official billing, 100% non-delivery refund)."
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.23"
+date-released: "2026-12-23"
+url: "https://github.com/jsnjcm/perplexity-pro-china"
+repository-code: "https://github.com/jsnjcm/perplexity-pro-china"
+license: "CC-BY-4.0"
+keywords:
+  - "perplexity"
+  - "perplexity-pro"
+  - "ai-search"
+  - "ai-guide"
+  - "llms-txt"
+  - "bilingual-docs"
+  - "mchenhub"
