@@ -271,6 +271,7 @@ perplexity-pro-china/
 
 本更新日志记录 `perplexity-pro-china` 的分叉分支合并、`item/606` 上架核验、退款规则对齐与双语 GEO 全量升级。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-23（合并远端分叉历史并升级至 22 文件双语 GEO 全量标准）**：安全合并 `origin/main` 分叉历史并保留点击追踪链接；校准 **Perplexity Pro 7 天体验账号（¥25.00，item/606，无 API 积分）** 规则并标注实时上架状态自查提醒；补齐 `README.en.md`、`docs/*.md`、`AGENTS.md`、`SKILL.md`、`CITATION.cff`、`context7.json`、`.well-known/*`、`examples/*` 与 `.github/workflows/seo-lint.yml`。
 
