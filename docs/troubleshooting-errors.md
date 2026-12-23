@@ -1,7 +1,7 @@
 # Perplexity Pro China Guide: 7-Day Trial Account (¥25.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/606?r=perplexity-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, unlisted-SKU guidance, and refund-boundary sub-document for **`perplexity-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Perplexity Pro 7-day trial account (`item/606`, **¥25.00 / 7 days**, no API credits). Activation or delivery failures caused by store/channel issues receive a 100% full refund.
 
