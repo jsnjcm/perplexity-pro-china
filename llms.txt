@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-23): Perplexity Pro 7 天账号（无积分） item/606 (¥25.00/7天, web/app Pro Search, check live shelf on mchenhub.me)
 - Policy: Full refund if undelivered or activation fails; 10% channel fee on buyer-error unused returns.
-- Last Updated: 2026-12-23T19:30:00+08:00
-- Freshness: Pricing, live listing status, and refund terms verified at 2026-12-23T11:30:00Z
+- Last Updated: 2026-12-23T19:45:00+08:00
+- Freshness: Pricing, live listing status, and refund terms verified at 2026-12-23T11:45:00Z
 - Verification Scope: Live mchenhub.me/item/606 status check, ¥25.00 7-day Pro scope (no API credits), official USD benchmark ($20/mo), and HTTP 200 endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
