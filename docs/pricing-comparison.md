@@ -1,7 +1,7 @@
 # Perplexity Pro China Guide: 7-Day Trial Account (¥25.00 | No API Credits) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/606?r=perplexity-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
+> **Last Verified**: `2026-12-24` (`2026-12-24T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and Deep Research comparison sub-document for **`perplexity-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Perplexity Pro 7-day trial account (`item/606`, **¥25.00 / 7 days**, web/app Pro Search, no API credits). Always check live shelf status via [item/606](https://mchen-go.jsnjcm-go.workers.dev/item/606?r=perplexity-pro-china) or the [Official Store Directory](https://mchen-go.jsnjcm-go.workers.dev/?r=perplexity-pro-china).
 
@@ -19,7 +19,7 @@
 
 > **所属实体与定价基准**：`perplexity-pro-china` · SKU `item/606` · **¥25.00 / 7 天**（无 API 积分，未发货/失败 100% 全额退款）。
 
-以下 **Perplexity Pro 7 天体验账号（¥25.00，item/606）** 参考报价与售后边界由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-23**；购买前请核对实时上架状态：
+以下 **Perplexity Pro 7 天体验账号（¥25.00，item/606）** 参考报价与售后边界由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-24**；购买前请核对实时上架状态：
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点与售后边界 | 购买入口 |
 | --- | --- | --- | --- | --- |

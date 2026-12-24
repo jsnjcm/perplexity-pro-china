@@ -1,7 +1,7 @@
 # Perplexity Pro China Guide: 7-Day Trial Account (¥25.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/606?r=perplexity-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
+> **Last Verified**: `2026-12-24` (`2026-12-24T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, unlisted-SKU guidance, and refund-boundary sub-document for **`perplexity-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Perplexity Pro 7-day trial account (`item/606`, **¥25.00 / 7 days**, no API credits). Activation or delivery failures caused by store/channel issues receive a 100% full refund.
 
@@ -53,7 +53,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 > **所属实体与兼容锚点**：`perplexity-pro-china` · SKU `item/606`（**¥25.00**）· Web / iOS / Android 需固定美/新/日/欧静态节点。
 
-核验于 **2026-12-23**，**Perplexity Pro 7 天体验账号（¥25.00）** 运行于桌面浏览器与移动端 App，使用期间请锁定单一固定海外静态节点：
+核验于 **2026-12-24**，**Perplexity Pro 7 天体验账号（¥25.00）** 运行于桌面浏览器与移动端 App，使用期间请锁定单一固定海外静态节点：
 
 | 适用产品 / 工作流 | 支持客户端与核心功能 | 推荐网络与浏览器配置 | 兼容与质保关键说明 |
 | --- | --- | --- | --- |

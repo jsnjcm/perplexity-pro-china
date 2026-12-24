@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/perplexity-pro-china",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for Perplexity Pro 7-Day Trial Account (item/606, ¥25.00/7d, web/app Pro Search without API credits, 100% non-delivery refund).",
   "url": "https://gitmcp.io/jsnjcm/perplexity-pro-china",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 17334,
-        "approx_tokens": 4334
+        "bytes": 17565,
+        "approx_tokens": 4392
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 30996,
-        "approx_tokens": 7749
+        "bytes": 31470,
+        "approx_tokens": 7868
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 71686,
-        "approx_tokens": 17922
+        "bytes": 72191,
+        "approx_tokens": 18048
       }
     ],
     "skills": {
